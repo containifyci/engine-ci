@@ -105,6 +105,7 @@ func (c GolangCiLint) LintScript(tags []string, folder string) string {
 set -x
 mkdir -p ~/.ssh
 ssh-keyscan github.com >> ~/.ssh/known_hosts
-%s`, cmd)
+cd %s
+%s`, folder, cmd)
 	return script
 }

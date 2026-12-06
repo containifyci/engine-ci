@@ -8,12 +8,13 @@ import (
 
 func TestCopyLintScript(t *testing.T) {
 	gcl := NewGolangCiLint()
-	script := gcl.LintScript([]string{"build_tag"}, ".")
+	script := gcl.LintScript([]string{"build_tag"}, "folder")
 
 	assert.Equal(t, `#!/bin/sh
 set -x
 mkdir -p ~/.ssh
 ssh-keyscan github.com >> ~/.ssh/known_hosts
+cd folder
 golangci-lint -v run --build-tags build_tag --timeout=5m`, script)
 }
 
@@ -36,6 +37,7 @@ func TestCopyLintScriptGCL(t *testing.T) {
 set -x
 mkdir -p ~/.ssh
 ssh-keyscan github.com >> ~/.ssh/known_hosts
+cd .
 golangci-lint custom
 build/custom-gcl run --build-tags build_tag`, script)
 }

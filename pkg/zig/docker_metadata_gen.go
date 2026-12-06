@@ -8,18 +8,20 @@ const (
 	ImageVersion = "3.24"
 
 	// DockerfileChecksum is the checksum of the Dockerfile content
-	DockerfileChecksum = "f5a4837f6230be39a436775c910bc38de916c01a9384f040c1aa92ef3ef23c29"
+	DockerfileChecksum = "e57560cbb7bf726aa2754efc415f8e47f674ee656580cb43c6040e0c69d1d359"
 )
 
 // DockerfileContent contains the embedded Dockerfile content
 var DockerfileContent = `FROM alpine:3.24
 ARG ZIG_VERSION=0.17.1
 
-RUN apk add --no-cache curl xz python3 && \
+RUN apk add --no-cache python3 nodejs && \
+    apk add --no-cache --virtual .build-deps curl xz && \
     ZIG_ARCH=$(uname -m | sed 's/arm64/aarch64/' | sed 's/amd64/x86_64/') && \
     curl -L https://ziglang.org/builds/zig-${ZIG_ARCH}-linux-${ZIG_VERSION}.tar.xz \
     | tar -xJ -C /usr/local && \
-    ln -s /usr/local/zig-${ZIG_ARCH}-linux-${ZIG_VERSION}/zig /usr/local/bin/zig
+    ln -s /usr/local/zig-${ZIG_ARCH}-linux-${ZIG_VERSION}/zig /usr/local/bin/zig && \
+    apk del .build-deps
 
 WORKDIR /app
 
