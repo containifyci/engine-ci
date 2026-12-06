@@ -9,7 +9,7 @@ go 1.27.0
 require (
 	cloud.google.com/go/iam v1.15.1
 	github.com/containifyci/engine-ci/protos2 v0.27.6
-	github.com/containifyci/go-self-update v0.2.7
+	github.com/containifyci/go-self-update v0.3.0
 	github.com/dusted-go/logging v1.3.0
 	github.com/gorilla/mux v1.8.1
 	github.com/gorilla/websocket v1.5.3
