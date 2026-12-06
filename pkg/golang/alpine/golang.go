@@ -153,9 +153,9 @@ func (c *GoContainer) Lint() (string, error) {
 	opts.WorkingDir = "/src"
 
 	dir, _ := filepath.Abs(".")
-	if c.Folder != "" {
-		dir, _ = filepath.Abs(c.Folder)
-	}
+	// if c.Folder != "" {
+	// 	dir, _ = filepath.Abs(c.Folder)
+	// }
 	cache := CacheFolder()
 	if cache == "" {
 		cache, _ = filepath.Abs(".tmp/go")
