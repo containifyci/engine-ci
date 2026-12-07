@@ -8,7 +8,7 @@ const (
 	ImageVersion = "1.27.4-alpine"
 
 	// DockerfileChecksum is the checksum of the Dockerfile content
-	DockerfileChecksum = "c3fb42d9709ecdc6358cacc03646820c17982f0a39ad8be323698f78b19c5e57"
+	DockerfileChecksum = "55d4561a45872c83e9505d1052159ed2363e75df836da853e2b25e11517de94e"
 )
 
 // DockerfileContent contains the embedded Dockerfile content
@@ -19,7 +19,7 @@ RUN apk --no-cache add git openssh-client && \
 
 RUN go install github.com/wadey/gocovmerge@latest && \
   go install golang.org/x/tools/go/analysis/passes/fieldalignment/cmd/fieldalignment@latest && \
-  go install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.14.0 && \
+  go install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.15.0 && \
   go clean -cache && \
   go clean -modcache
 `
@@ -30,7 +30,7 @@ const (
 	ImageVersionChromium = "1.27.4-alpine"
 
 	// DockerfileChecksumChromium is the checksum of the Dockerfile content
-	DockerfileChecksumChromium = "23814363f7b2c789db7215d5375224158edd20b8173ba8722dc714999204b01e"
+	DockerfileChecksumChromium = "47f809298463554eea6221da43697ea5ee8d9d0bd3b7cca78aa97450bdff6914"
 )
 
 // DockerfileContentChromium contains the embedded Dockerfile content
@@ -41,7 +41,7 @@ RUN apk --no-cache add git openssh-client chromium && \
 
 RUN go install github.com/wadey/gocovmerge@latest && \
   go install golang.org/x/tools/go/analysis/passes/fieldalignment/cmd/fieldalignment@latest && \
-  go install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.14.0 && \
+  go install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.15.0 && \
   go clean -cache && \
   go clean -modcache
 `

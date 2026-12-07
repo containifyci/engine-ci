@@ -61,6 +61,10 @@ linters:
       - linters:
           - govet
         text: 'shadow: declaration of "(err|ctx)" shadows declaration at'
+      - linters:
+          - govet
+        text: 'fieldalignment:'
+        path: protos2
     paths:
       - third_party$
       - builtin$

@@ -9,6 +9,7 @@ import (
 	"gopkg.in/yaml.v3"
 )
 
+//nolint:govet // fieldalignment: cant be fixed right now
 type FileCache struct {
 	cache       bool
 	fileName    string
