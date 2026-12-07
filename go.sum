@@ -67,8 +67,8 @@ github.com/containers/psgo v1.10.0 h1:r9cEzAMVRtC0sw4ayIPjbd9EgF9pPaTCqKgDHhS0D/
 github.com/containers/psgo v1.10.0/go.mod h1:e44fw+1A7eJH1y0eWAo3P7sjfftXDlfF4AY498h+svQ=
 github.com/containifyci/engine-ci/protos2 v0.27.6 h1:9Y5AQhV4q3octUbPxfiRs93pJ8oS1t92hR5W8lH8mNo=
 github.com/containifyci/engine-ci/protos2 v0.27.6/go.mod h1:5lmK79F+e8a+uffCNYcZHmcifvyYQ4wRG+gHUvkIKWk=
-github.com/containifyci/go-self-update v0.2.7 h1:lBvhPP2UIRzs/jwfBnQCjzp6lyXPlvCM0vocvwp0CyY=
-github.com/containifyci/go-self-update v0.2.7/go.mod h1:lj4fxwO5INeEEV99Bv3v/XHRfdRCMzl0aeWVgks3mTk=
+github.com/containifyci/go-self-update v0.3.0 h1:fXul9vXFWUtceqSkAi1NM6LZLcEpNEQkP6wYOQbSLRs=
+github.com/containifyci/go-self-update v0.3.0/go.mod h1:M90ehWURHpSIsoCwvKsNLATNl4fxh9MwnBfZmsh5UHc=
 github.com/coreos/go-systemd/v22 v22.7.0 h1:LAEzFkke61DFROc7zNLX/WA2i5J8gYqe0rSj9KI28KA=
 github.com/coreos/go-systemd/v22 v22.7.0/go.mod h1:xNUYtjHu2EDXbsxz1i41wouACIwT7Ybq9o0BQhMwD0w=
 github.com/cpuguy83/go-md2man/v2 v2.0.6/go.mod h1:oOW0eioCTA6cOiMLiUPZOpcVxMig6NIQQ7OS05n1F4g=
