@@ -5,14 +5,14 @@ package zig
 // Default Dockerfile (Dockerfile.zig)
 const (
 	// ImageVersion is the golang version extracted from the Dockerfile
-	ImageVersion = "3.24"
+	ImageVersion = "3.25"
 
 	// DockerfileChecksum is the checksum of the Dockerfile content
-	DockerfileChecksum = "e57560cbb7bf726aa2754efc415f8e47f674ee656580cb43c6040e0c69d1d359"
+	DockerfileChecksum = "b74a91c1aa7971ba47a1943227803e83fb4836f528f9c57f6a38dc84bfcd10be"
 )
 
 // DockerfileContent contains the embedded Dockerfile content
-var DockerfileContent = `FROM alpine:3.24
+var DockerfileContent = `FROM alpine:3.25
 ARG ZIG_VERSION=0.17.1
 
 RUN apk add --no-cache python3 nodejs && \

@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 ARG ZIG_VERSION=0.17.1
 
 RUN apk add --no-cache python3 nodejs && \
