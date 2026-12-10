@@ -28,7 +28,7 @@ var defaultGoreleaserConfig []byte
 var defaultZigGoreleaserConfig []byte
 
 const (
-	IMAGE             = "goreleaser/goreleaser:v2.18.1"
+	IMAGE             = "goreleaser/goreleaser:v2.20.5"
 	defaultConfigPath = "/tmp/.goreleaser-default.yaml"
 	zigCacheLocation  = "/root/.cache/zig"
 )
@@ -56,12 +56,12 @@ func New() build.BuildStep {
 			container := new(build)
 			return container.Run()
 		},
-		MatchedFn: Matches,
-		ImagesFn:  goreleaserImages,
+		MatchedFn:            Matches,
+		ImagesFn:             goreleaserImages,
 		IntermediateImagesFn: build.SingleIntermediateImage(ZigGoreleaserImage, "pkg/goreleaser/Dockerfile.goreleaser-zig"),
-		Name_:  "gorelease",
-		Alias_: "release",
-		Async_: false,
+		Name_:                "gorelease",
+		Alias_:               "release",
+		Async_:               false,
 	}
 }
 
