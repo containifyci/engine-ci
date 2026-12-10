@@ -1,4 +1,4 @@
-FROM goreleaser/goreleaser:v2.20.3
+FROM goreleaser/goreleaser:v2.20.5
 ARG ZIG_VERSION="0.17.1"
 
 RUN apk add --no-cache curl xz && \
