@@ -5,19 +5,19 @@ package goreleaser
 // Default Dockerfile (Dockerfile.goreleaser-zig)
 const (
 	// ImageVersion is the golang version extracted from the Dockerfile
-	ImageVersion = "v2.20.3"
+	ImageVersion = "v2.20.5"
 
 	// DockerfileChecksum is the checksum of the Dockerfile content
-	DockerfileChecksum = "32363250e34f024900a8e4b31c43f40c5be0e734e2a6974b22048267c9fe44ea"
+	DockerfileChecksum = "cc196ccb6c82f4f6e209923399a8857a78f7b3853d0e1016dc421319a7887865"
 )
 
 // DockerfileContent contains the embedded Dockerfile content
-var DockerfileContent = `FROM goreleaser/goreleaser:v2.20.3
+var DockerfileContent = `FROM goreleaser/goreleaser:v2.20.5
 ARG ZIG_VERSION="0.17.1"
 
 RUN apk add --no-cache curl xz && \
     ZIG_ARCH=$(uname -m | sed 's/arm64/aarch64/' | sed 's/amd64/x86_64/') && \
-    curl -L https://ziglang.org/builds/zig-${ZIG_ARCH}-linux-${ZIG_VERSION}.tar.xz \
+    curl -L https://ziglang.org/download/${ZIG_VERSION}/zig-${ZIG_ARCH}-linux-${ZIG_VERSION}.tar.xz \
     | tar -xJ -C /usr/local && \
     ln -s /usr/local/zig-${ZIG_ARCH}-linux-${ZIG_VERSION}/zig /usr/local/bin/zig && \
     apk del curl xz && \

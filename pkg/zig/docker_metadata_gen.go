@@ -8,7 +8,7 @@ const (
 	ImageVersion = "3.25"
 
 	// DockerfileChecksum is the checksum of the Dockerfile content
-	DockerfileChecksum = "b74a91c1aa7971ba47a1943227803e83fb4836f528f9c57f6a38dc84bfcd10be"
+	DockerfileChecksum = "ff451f7bb5b0c2435589a13cb1d656db775c429011808f920d047de47db0eb79"
 )
 
 // DockerfileContent contains the embedded Dockerfile content
@@ -18,7 +18,7 @@ ARG ZIG_VERSION=0.17.1
 RUN apk add --no-cache python3 nodejs && \
     apk add --no-cache --virtual .build-deps curl xz && \
     ZIG_ARCH=$(uname -m | sed 's/arm64/aarch64/' | sed 's/amd64/x86_64/') && \
-    curl -L https://ziglang.org/builds/zig-${ZIG_ARCH}-linux-${ZIG_VERSION}.tar.xz \
+    curl -L https://ziglang.org/download/${ZIG_VERSION}/zig-${ZIG_ARCH}-linux-${ZIG_VERSION}.tar.xz \
     | tar -xJ -C /usr/local && \
     ln -s /usr/local/zig-${ZIG_ARCH}-linux-${ZIG_VERSION}/zig /usr/local/bin/zig && \
     apk del .build-deps
