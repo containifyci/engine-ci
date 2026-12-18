@@ -5,14 +5,14 @@ package debian
 // Default Dockerfile (Dockerfilego)
 const (
 	// ImageVersion is the golang version extracted from the Dockerfile
-	ImageVersion = "1.27.4"
+	ImageVersion = "1.27.5"
 
 	// DockerfileChecksum is the checksum of the Dockerfile content
-	DockerfileChecksum = "22512e56b99b630c590ccda37bf55c146c8eef748009ebfc94cb31f212ac128b"
+	DockerfileChecksum = "b5c5c3a78f6a2a8c6a80637a35640e957a1d1d4c73a043ccb9119d244862da53"
 )
 
 // DockerfileContent contains the embedded Dockerfile content
-var DockerfileContent = `FROM golang:1.27.4
+var DockerfileContent = `FROM golang:1.27.5
 
 # Note: libbtrfs-dev is not needed since we build with exclude_graphdriver_btrfs tag
 RUN apt-get update && \
