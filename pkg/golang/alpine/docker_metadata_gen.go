@@ -5,14 +5,14 @@ package alpine
 // Default Dockerfile (Dockerfile_go)
 const (
 	// ImageVersion is the golang version extracted from the Dockerfile
-	ImageVersion = "1.27.4-alpine"
+	ImageVersion = "1.27.5-alpine"
 
 	// DockerfileChecksum is the checksum of the Dockerfile content
-	DockerfileChecksum = "e615cdf23186e4a679a7262a40c6bb554181b1cf2c321d395bcf2ed32118f6ba"
+	DockerfileChecksum = "a329924c2ad67cb9dd9139a3078530e6399dde041db6ac0c1da9ed5e3bdf95e6"
 )
 
 // DockerfileContent contains the embedded Dockerfile content
-var DockerfileContent = `FROM golang:1.27.4-alpine
+var DockerfileContent = `FROM golang:1.27.5-alpine
 
 RUN apk --no-cache add git openssh-client && \
   rm -rf /var/cache/apk/*
@@ -27,14 +27,14 @@ RUN go install github.com/wadey/gocovmerge@latest && \
 // chromium variant (Dockerfile_chromium_go)
 const (
 	// ImageVersionChromium is the golang version extracted from the Dockerfile
-	ImageVersionChromium = "1.27.4-alpine"
+	ImageVersionChromium = "1.27.5-alpine"
 
 	// DockerfileChecksumChromium is the checksum of the Dockerfile content
-	DockerfileChecksumChromium = "b75fc6da8dd69c497f1a1a8b79b2121b86746d03b6fd9b98b2af3eeb9533d617"
+	DockerfileChecksumChromium = "71b20f5a01c0b464d90370ef0db56378cc4e271dcf75cd5fbe1604fea989978f"
 )
 
 // DockerfileContentChromium contains the embedded Dockerfile content
-var DockerfileContentChromium = `FROM golang:1.27.4-alpine
+var DockerfileContentChromium = `FROM golang:1.27.5-alpine
 
 RUN apk --no-cache add git openssh-client chromium && \
   rm -rf /var/cache/apk/*

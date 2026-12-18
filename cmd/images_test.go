@@ -46,10 +46,10 @@ func TestCollectImagesKnownImages(t *testing.T) {
 	expected := []string{
 		"zig-3.25",
 		"goreleaser-zig-v2.20.5",
-		"golang-1.27.4-alpine",
-		"golang-1.27.4-alpine-chromium",
-		"golang-1.27.4",
-		"golang-1.27.4-cgo",
+		"golang-1.27.5-alpine",
+		"golang-1.27.5-alpine-chromium",
+		"golang-1.27.5",
+		"golang-1.27.5-cgo",
 
 		"gcloud",
 		"gh",

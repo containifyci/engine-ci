@@ -5,14 +5,14 @@ package debiancgo
 // Default Dockerfile (Dockerfilego)
 const (
 	// ImageVersion is the golang version extracted from the Dockerfile
-	ImageVersion = "1.27.4"
+	ImageVersion = "1.27.5"
 
 	// DockerfileChecksum is the checksum of the Dockerfile content
-	DockerfileChecksum = "e5f7e05ea5f04a1549e00eebdc13c2f717ae0ea62eace7a474a2e3dcb650e369"
+	DockerfileChecksum = "08bab9d51fb2f483fa2a1e643dbf2ab6519355cc5f87d3f2c1ad9a0f6aa1e7bb"
 )
 
 // DockerfileContent contains the embedded Dockerfile content
-var DockerfileContent = `FROM golang:1.27.4
+var DockerfileContent = `FROM golang:1.27.5
 
 RUN apt-get update && \
     apt-get install -y clang build-essential \
