@@ -1,7 +1,7 @@
 github.com/bufbuild/protocompile v0.14.1 h1:iA73zAf/fyljNjQKwYzUHD6AD4R8KMasmwa/FBatYVw=
 github.com/bufbuild/protocompile v0.14.1/go.mod h1:ppVdAIhbr2H8asPk6k4pY7t9zB1OU5DoEw9xY/FUi1c=
-github.com/containifyci/engine-ci/protos2 v0.27.7 h1:XKVnA9WAsmLktw5Gi88HW7VxM0GXS05jfOs7T1hn0QU=
-github.com/containifyci/engine-ci/protos2 v0.27.7/go.mod h1:wNq38O48UBdMT5HLitw3Zc+tfk2xAE7yUoeWjMHcuWY=
+github.com/containifyci/engine-ci/protos2 v0.27.8 h1:v8OjsHJ80B4kdZ5BnAtoxqMvGPtKnYUmT2oKdHqJcVs=
+github.com/containifyci/engine-ci/protos2 v0.27.8/go.mod h1:fmv2EfznAX2QyYZ7rWilVDB/IHJII3XaSLIBydON2t4=
 github.com/davecgh/go-spew v1.1.0/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/fatih/color v1.13.0/go.mod h1:kLAiJbzzSOZDVNGyDpeOxJ47H46qBXwg5ILebYFFOfk=
