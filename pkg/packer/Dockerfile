@@ -1,6 +1,6 @@
 FROM hashicorp/packer:full as builder
 
-FROM golang:1.27.4-alpine
+FROM golang:1.27.5-alpine
 
 COPY --from=builder /bin/packer /bin/packer
 
